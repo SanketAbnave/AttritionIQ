@@ -606,7 +606,7 @@ Potential next steps for the project include:
 **Sanket Abnave**
 
 -   GitHub Project Link: https://hr-attrition-analytics-dashboard-rxf5xcj56m6a6quq83a2vw.streamlit.app/
-    Abnave](https://www.linkedin.com/in/sanket-abnave-3332381b5/)
+   
 
 ------------------------------------------------------------------------
 
